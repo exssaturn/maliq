@@ -1,0 +1,454 @@
+[
+  {
+    "path": "dist/app.mjs",
+    "bytes": 24547
+  },
+  {
+    "path": "dist/assets/answer-icons/q1_a.svg",
+    "bytes": 714
+  },
+  {
+    "path": "dist/assets/answer-icons/q1_b.svg",
+    "bytes": 795
+  },
+  {
+    "path": "dist/assets/answer-icons/q1_c.svg",
+    "bytes": 545
+  },
+  {
+    "path": "dist/assets/answer-icons/q1_d.svg",
+    "bytes": 458
+  },
+  {
+    "path": "dist/assets/answer-icons/q2_a.svg",
+    "bytes": 462
+  },
+  {
+    "path": "dist/assets/answer-icons/q2_b.svg",
+    "bytes": 540
+  },
+  {
+    "path": "dist/assets/answer-icons/q2_c.svg",
+    "bytes": 486
+  },
+  {
+    "path": "dist/assets/answer-icons/q2_d.svg",
+    "bytes": 513
+  },
+  {
+    "path": "dist/assets/answer-icons/q3_a.svg",
+    "bytes": 693
+  },
+  {
+    "path": "dist/assets/answer-icons/q3_b.svg",
+    "bytes": 632
+  },
+  {
+    "path": "dist/assets/answer-icons/q3_c.svg",
+    "bytes": 578
+  },
+  {
+    "path": "dist/assets/answer-icons/q3_d.svg",
+    "bytes": 434
+  },
+  {
+    "path": "dist/assets/answer-icons/q4_a.svg",
+    "bytes": 478
+  },
+  {
+    "path": "dist/assets/answer-icons/q4_b.svg",
+    "bytes": 849
+  },
+  {
+    "path": "dist/assets/answer-icons/q4_c.svg",
+    "bytes": 469
+  },
+  {
+    "path": "dist/assets/answer-icons/q4_d.svg",
+    "bytes": 473
+  },
+  {
+    "path": "dist/assets/answer-icons/q5_a.svg",
+    "bytes": 494
+  },
+  {
+    "path": "dist/assets/answer-icons/q5_b.svg",
+    "bytes": 592
+  },
+  {
+    "path": "dist/assets/answer-icons/q5_c.svg",
+    "bytes": 559
+  },
+  {
+    "path": "dist/assets/answer-icons/q5_d.svg",
+    "bytes": 536
+  },
+  {
+    "path": "dist/assets/answer-icons/q6_a.svg",
+    "bytes": 565
+  },
+  {
+    "path": "dist/assets/answer-icons/q6_b.svg",
+    "bytes": 506
+  },
+  {
+    "path": "dist/assets/answer-icons/q6_c.svg",
+    "bytes": 469
+  },
+  {
+    "path": "dist/assets/answer-icons/q6_d.svg",
+    "bytes": 605
+  },
+  {
+    "path": "dist/assets/answer-icons/q7_a.svg",
+    "bytes": 587
+  },
+  {
+    "path": "dist/assets/answer-icons/q7_b.svg",
+    "bytes": 503
+  },
+  {
+    "path": "dist/assets/answer-icons/q7_c.svg",
+    "bytes": 481
+  },
+  {
+    "path": "dist/assets/answer-icons/q7_d.svg",
+    "bytes": 583
+  },
+  {
+    "path": "dist/assets/audio/maliq-c-20261130.m4a",
+    "bytes": 987532
+  },
+  {
+    "path": "dist/assets/audio/maliq-d-20261130.m4a",
+    "bytes": 987532
+  },
+  {
+    "path": "dist/assets/audio/maliq-f-20261130.m4a",
+    "bytes": 987532
+  },
+  {
+    "path": "dist/assets/audio/maliq-p-20261130.m4a",
+    "bytes": 987532
+  },
+  {
+    "path": "dist/assets/audio/maliq-q-20261130.m4a",
+    "bytes": 987532
+  },
+  {
+    "path": "dist/assets/audio/maliq-r-20261130.m4a",
+    "bytes": 987532
+  },
+  {
+    "path": "dist/assets/audio/maliq-s-20261130.m4a",
+    "bytes": 738885
+  },
+  {
+    "path": "dist/assets/audio/maliq-t-20261130.m4a",
+    "bytes": 738884
+  },
+  {
+    "path": "dist/assets/band-act-1.webp",
+    "bytes": 20062
+  },
+  {
+    "path": "dist/assets/band-act-2.webp",
+    "bytes": 39448
+  },
+  {
+    "path": "dist/assets/band-act-3.webp",
+    "bytes": 24168
+  },
+  {
+    "path": "dist/assets/band-act-4.webp",
+    "bytes": 45570
+  },
+  {
+    "path": "dist/assets/branding/headline.png",
+    "bytes": 112361
+  },
+  {
+    "path": "dist/assets/branding/maliq.png",
+    "bytes": 181331
+  },
+  {
+    "path": "dist/assets/branding/yolo-dark.png",
+    "bytes": 17347
+  },
+  {
+    "path": "dist/assets/mad-2026-1.webp",
+    "bytes": 43934
+  },
+  {
+    "path": "dist/assets/mad-2026-2.webp",
+    "bytes": 48056
+  },
+  {
+    "path": "dist/assets/mad-2026-3.webp",
+    "bytes": 51434
+  },
+  {
+    "path": "dist/assets/mad-2026-4.webp",
+    "bytes": 110594
+  },
+  {
+    "path": "dist/assets/mad-2026-5.webp",
+    "bytes": 82558
+  },
+  {
+    "path": "dist/assets/mad-2026-6.webp",
+    "bytes": 37610
+  },
+  {
+    "path": "dist/assets/mad-2026-7.webp",
+    "bytes": 66334
+  },
+  {
+    "path": "dist/assets/mad-2026-8.webp",
+    "bytes": 59292
+  },
+  {
+    "path": "dist/assets/maliq-logo.png",
+    "bytes": 27452
+  },
+  {
+    "path": "dist/assets/motifs/C.svg",
+    "bytes": 357
+  },
+  {
+    "path": "dist/assets/motifs/D.svg",
+    "bytes": 489
+  },
+  {
+    "path": "dist/assets/motifs/F.svg",
+    "bytes": 444
+  },
+  {
+    "path": "dist/assets/motifs/P.svg",
+    "bytes": 412
+  },
+  {
+    "path": "dist/assets/motifs/Q.svg",
+    "bytes": 465
+  },
+  {
+    "path": "dist/assets/motifs/R.svg",
+    "bytes": 388
+  },
+  {
+    "path": "dist/assets/motifs/S.svg",
+    "bytes": 386
+  },
+  {
+    "path": "dist/assets/motifs/T.svg",
+    "bytes": 388
+  },
+  {
+    "path": "dist/assets/og.png",
+    "bytes": 38763
+  },
+  {
+    "path": "dist/assets/poster.webp",
+    "bytes": 88918
+  },
+  {
+    "path": "dist/assets/share/comforting-1080x1920.png",
+    "bytes": 84414
+  },
+  {
+    "path": "dist/assets/share/comforting-bm-1080x1920.png",
+    "bytes": 86971
+  },
+  {
+    "path": "dist/assets/share/comforting-en-1080x1920.png",
+    "bytes": 83501
+  },
+  {
+    "path": "dist/assets/share/devoted-1080x1920.png",
+    "bytes": 76649
+  },
+  {
+    "path": "dist/assets/share/devoted-bm-1080x1920.png",
+    "bytes": 78127
+  },
+  {
+    "path": "dist/assets/share/devoted-en-1080x1920.png",
+    "bytes": 75771
+  },
+  {
+    "path": "dist/assets/share/dreamer-1080x1920.png",
+    "bytes": 70780
+  },
+  {
+    "path": "dist/assets/share/dreamer-bm-1080x1920.png",
+    "bytes": 73472
+  },
+  {
+    "path": "dist/assets/share/dreamer-en-1080x1920.png",
+    "bytes": 70060
+  },
+  {
+    "path": "dist/assets/share/passionate-1080x1920.png",
+    "bytes": 80936
+  },
+  {
+    "path": "dist/assets/share/passionate-bm-1080x1920.png",
+    "bytes": 86112
+  },
+  {
+    "path": "dist/assets/share/passionate-en-1080x1920.png",
+    "bytes": 79968
+  },
+  {
+    "path": "dist/assets/share/playful-1080x1920.png",
+    "bytes": 69920
+  },
+  {
+    "path": "dist/assets/share/playful-bm-1080x1920.png",
+    "bytes": 73355
+  },
+  {
+    "path": "dist/assets/share/playful-en-1080x1920.png",
+    "bytes": 69159
+  },
+  {
+    "path": "dist/assets/share/quiet-1080x1920.png",
+    "bytes": 73516
+  },
+  {
+    "path": "dist/assets/share/quiet-bm-1080x1920.png",
+    "bytes": 80464
+  },
+  {
+    "path": "dist/assets/share/quiet-en-1080x1920.png",
+    "bytes": 72802
+  },
+  {
+    "path": "dist/assets/share/sentimental-1080x1920.png",
+    "bytes": 75424
+  },
+  {
+    "path": "dist/assets/share/sentimental-bm-1080x1920.png",
+    "bytes": 76294
+  },
+  {
+    "path": "dist/assets/share/sentimental-en-1080x1920.png",
+    "bytes": 74498
+  },
+  {
+    "path": "dist/assets/share/thoughtful-1080x1920.png",
+    "bytes": 77419
+  },
+  {
+    "path": "dist/assets/share/thoughtful-bm-1080x1920.png",
+    "bytes": 90337
+  },
+  {
+    "path": "dist/assets/share/thoughtful-en-1080x1920.png",
+    "bytes": 76548
+  },
+  {
+    "path": "dist/attribution.mjs",
+    "bytes": 2743
+  },
+  {
+    "path": "dist/audio.mjs",
+    "bytes": 1883
+  },
+  {
+    "path": "dist/bootstrap.mjs",
+    "bytes": 1531
+  },
+  {
+    "path": "dist/critical-copy.mjs",
+    "bytes": 1095
+  },
+  {
+    "path": "dist/data/answer-icons.json",
+    "bytes": 9284
+  },
+  {
+    "path": "dist/data/audio-manifest.json",
+    "bytes": 8658
+  },
+  {
+    "path": "dist/data/campaign.json",
+    "bytes": 3988
+  },
+  {
+    "path": "dist/data/locales/bm.json",
+    "bytes": 16376
+  },
+  {
+    "path": "dist/data/locales/en.json",
+    "bytes": 14186
+  },
+  {
+    "path": "dist/data/outcome-visuals.json",
+    "bytes": 4917
+  },
+  {
+    "path": "dist/data/privacy-copy.json",
+    "bytes": 2345
+  },
+  {
+    "path": "dist/data/quiz.json",
+    "bytes": 15446
+  },
+  {
+    "path": "dist/data/ui-copy.json",
+    "bytes": 2854
+  },
+  {
+    "path": "dist/index.html",
+    "bytes": 2698
+  },
+  {
+    "path": "dist/loading.mjs",
+    "bytes": 456
+  },
+  {
+    "path": "dist/locale.mjs",
+    "bytes": 1082
+  },
+  {
+    "path": "dist/measurement-core.mjs",
+    "bytes": 7386
+  },
+  {
+    "path": "dist/measurement.mjs",
+    "bytes": 7135
+  },
+  {
+    "path": "dist/operations.mjs",
+    "bytes": 5424
+  },
+  {
+    "path": "dist/runtime-config.mjs",
+    "bytes": 2958
+  },
+  {
+    "path": "dist/scoring.mjs",
+    "bytes": 1705
+  },
+  {
+    "path": "dist/state.mjs",
+    "bytes": 809
+  },
+  {
+    "path": "dist/style.css",
+    "bytes": 15079
+  },
+  {
+    "path": "dist/tag-frame.html",
+    "bytes": 647
+  },
+  {
+    "path": "dist/tag-frame.mjs",
+    "bytes": 3422
+  },
+  {
+    "path": "dist/_headers",
+    "bytes": 250
+  }
+]

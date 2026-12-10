@@ -1,0 +1,22 @@
+{
+  "quizVersion": "v5",
+  "ga4": {"enabled": false, "measurementId": "", "debug": false},
+  "meta": {"enabled": false, "pixelId": ""},
+  "consentVersion": 1,
+  "consentDays": 180,
+  "visitorDays": 90,
+  "sessionMinutes": 30,
+  "sharing": {"baseUrl": "https://maliq-eight-hearts-review.frankkite8.chatgpt.site/"},
+  "attribution": {
+    "socialReferrals": true,
+    "defaultCampaign": "smr_kl_2027",
+    "allowed": {
+      "utm_source": ["instagram", "facebook", "whatsapp", "tiktok", "youtube", "google", "yolo", "partner", "influencer", "newsletter", "quiz_share"],
+      "utm_medium": ["social", "referral", "paid_social", "cpc", "email", "qr", "partner", "influencer"],
+      "utm_campaign": ["smr_kl_2027"],
+      "utm_content": [],
+      "utm_term": []
+    },
+    "referrerGroups": {"instagram": ["instagram.com"], "facebook": ["facebook.com", "fb.com"], "google": ["google.com", "google.com.my"], "tiktok": ["tiktok.com"], "yolo": ["yoloasia.com"]}
+  }
+}

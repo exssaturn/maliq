@@ -1,0 +1,71 @@
+{
+  "status": "private-review-english-v5",
+  "landing": {
+    "eyebrow": "Eight Hearts. One Night.",
+    "heading": "What Kind of Romantic Are You?",
+    "tagline": "Every heart has its own rhythm.",
+    "description": "Discover your romantic personality and the MALIQ song that matches your heart.",
+    "duration": "7 questions · About a minute",
+    "inclusion": "Single, together, or somewhere in between—answer as yourself, or imagine what feels right.",
+    "start": "Take the Quiz",
+    "sound": "Play my song at the reveal",
+    "soundHelp": "A short music clip will play after your last answer. You can turn it off anytime.",
+    "disclaimer": "A little fun, a little feeling. No right or wrong answers.",
+    "bandLine": "Setiap Cinta Ada Lagunya"
+  },
+  "question": {
+    "instruction": "Choose one answer to continue automatically.",
+    "back": "Previous question",
+    "progress": "Question {current} of 7",
+    "bandLabels": {
+      "q3": "The concert · Satu Malam Romantis",
+      "q5": "The song · Kita Bikin Romantis"
+    }
+  },
+  "result": {
+    "reveal": "Your heart beats to…",
+    "superpower": "Your romantic superpower",
+    "confession": "A little confession",
+    "songConnection": "Why this song fits",
+    "secondary": "Another side of your heart",
+    "ticketBridge": "Some feelings are better experienced live.",
+    "ticket": "Get Your Tickets",
+    "invitationSupport": "Come solo, bring friends, or make it a date.",
+    "share": "Share My Romantic Personality",
+    "retake": "Take the quiz again",
+    "stagingTicket": "Ticket link coming soon",
+    "unavailableTickets": "Ticket sales are currently unavailable.",
+    "ended": "This concert has taken place.",
+    "programNote": "Your match celebrates MALIQ’s music; it is not a promise of the concert setlist."
+  },
+  "audio": {
+    "loading": "Getting your love anthem ready…",
+    "play": "Play My Love Anthem",
+    "pause": "Pause",
+    "replay": "Replay",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "blocked": "Your song is ready. Tap to play.",
+    "error": "Your result is ready. The music couldn’t load—try again.",
+    "missing": "Music preview coming soon.",
+    "retry": "Try audio again"
+  },
+  "share": {
+    "heading": "I’ve found my rhythm. What’s yours?",
+    "native": "Share card",
+    "link": "Share quiz link",
+    "copy": "Copy quiz link",
+    "save": "Save card",
+    "copied": "Quiz link copied.",
+    "copyFailed": "Select and copy this quiz link.",
+    "saveFallback": "Open the card, then use your browser’s save or share option.",
+    "cancelled": "",
+    "unavailable": "Your card is taking a moment. You can still share the quiz link."
+  },
+  "retake": {
+    "heading": "Start a fresh quiz?",
+    "body": "Your current answers will be cleared.",
+    "confirm": "Start again",
+    "cancel": "Keep my result"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "maliq-eight-hearts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check:config": "node scripts/configure-runtime.mjs",
+    "campaign-link": "node scripts/campaign-link.mjs",
+    "package": "python3 scripts/package-handover.py"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

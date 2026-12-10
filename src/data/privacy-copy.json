@@ -1,0 +1,30 @@
+{
+  "en": {
+    "title": "Privacy choices",
+    "summary": "The quiz works without optional tracking. With your permission, Google Analytics helps us understand visits, quiz answers and results, music playback, sharing and ticket-link clicks. Optional Meta tracking helps measure advertising and reach interested visitors. These services may receive device, browser and network information. We do not send names, email addresses or free-text responses.",
+    "analytics": "Analytics",
+    "advertising": "Advertising",
+    "allow": "Allow all",
+    "decline": "Decline optional tracking",
+    "save": "Save choices",
+    "withdraw": "Withdraw consent",
+    "storage": "Your answers stay in this browser tab. Sound, language and privacy choices are saved on this device. You can change your choices or withdraw consent at any time using Privacy choices. Withdrawal stops future optional tracking; it does not delete information already received by Google or Meta.",
+    "google": "Google privacy information",
+    "meta": "Meta privacy information",
+    "unavailable": "Optional tracking is currently unavailable."
+  },
+  "bm": {
+    "title": "Pilihan privasi",
+    "summary": "Kuiz ini boleh digunakan tanpa penjejakan pilihan. Dengan kebenaran anda, Google Analytics membantu kami memahami lawatan, jawapan dan keputusan kuiz, main balik muzik, perkongsian serta klik pautan tiket. Penjejakan Meta pilihan membantu mengukur pengiklanan dan menjangkau pelawat yang berminat. Perkhidmatan ini mungkin menerima maklumat peranti, pelayar dan rangkaian. Kami tidak menghantar nama, alamat e-mel atau jawapan teks bebas.",
+    "analytics": "Analitik",
+    "advertising": "Pengiklanan",
+    "allow": "Benarkan semua",
+    "decline": "Tolak penjejakan pilihan",
+    "save": "Simpan pilihan",
+    "withdraw": "Tarik balik persetujuan",
+    "storage": "Jawapan anda kekal dalam tab pelayar ini. Pilihan bunyi, bahasa dan privasi disimpan pada peranti ini. Anda boleh menukar pilihan atau menarik balik persetujuan pada bila-bila masa melalui Pilihan privasi. Penarikan balik menghentikan penjejakan pilihan pada masa hadapan; ia tidak memadamkan maklumat yang telah diterima oleh Google atau Meta.",
+    "google": "Maklumat privasi Google",
+    "meta": "Maklumat privasi Meta",
+    "unavailable": "Penjejakan pilihan tidak tersedia buat masa ini."
+  }
+}

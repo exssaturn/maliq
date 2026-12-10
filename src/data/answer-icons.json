@@ -1,0 +1,254 @@
+[
+  {
+    "answerId": "q1_a",
+    "path": "assets/answer-icons/q1_a.svg",
+    "concept": "Test tube with heart bubbles",
+    "posterTreatment": "revised motif",
+    "reason": "Use a test tube rather than the poster\u2019s flask.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q1_b",
+    "path": "assets/answer-icons/q1_b.svg",
+    "concept": "Two laughing faces",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q1_c",
+    "path": "assets/answer-icons/q1_c.svg",
+    "concept": "Lowered shield",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q1_d",
+    "path": "assets/answer-icons/q1_d.svg",
+    "concept": "Future thought bubble",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q2_a",
+    "path": "assets/answer-icons/q2_a.svg",
+    "concept": "Remembered little details",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q2_b",
+    "path": "assets/answer-icons/q2_b.svg",
+    "concept": "Song in a message",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q2_c",
+    "path": "assets/answer-icons/q2_c.svg",
+    "concept": "Two people under an umbrella",
+    "posterTreatment": "revised motif",
+    "reason": "Show solidarity: two people share shelter, rather than one person racing a clock.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q2_d",
+    "path": "assets/answer-icons/q2_d.svg",
+    "concept": "Memory keepsake",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q3_a",
+    "path": "assets/answer-icons/q3_a.svg",
+    "concept": "Dancer and notes",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q3_b",
+    "path": "assets/answer-icons/q3_b.svg",
+    "concept": "Meeting eyes and sparks",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q3_c",
+    "path": "assets/answer-icons/q3_c.svg",
+    "concept": "Record and photograph",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q3_d",
+    "path": "assets/answer-icons/q3_d.svg",
+    "concept": "Together under a roof",
+    "posterTreatment": "revised motif",
+    "reason": "Replace the crowd with togetherness and a home outline.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q4_a",
+    "path": "assets/answer-icons/q4_a.svg",
+    "concept": "Personal note and pen",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q4_b",
+    "path": "assets/answer-icons/q4_b.svg",
+    "concept": "Two faces, meaningful glance",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q4_c",
+    "path": "assets/answer-icons/q4_c.svg",
+    "concept": "Clock and heart",
+    "posterTreatment": "revised motif",
+    "reason": "Replace footsteps with time intentionally given.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q4_d",
+    "path": "assets/answer-icons/q4_d.svg",
+    "concept": "Laughing comedy mask",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q5_a",
+    "path": "assets/answer-icons/q5_a.svg",
+    "concept": "Compass",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q5_b",
+    "path": "assets/answer-icons/q5_b.svg",
+    "concept": "Breakfast tray by a bed",
+    "posterTreatment": "revised motif",
+    "reason": "Add the breakfast-in-bed setting.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q5_c",
+    "path": "assets/answer-icons/q5_c.svg",
+    "concept": "Return to a special place",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q5_d",
+    "path": "assets/answer-icons/q5_d.svg",
+    "concept": "Future bucket list",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q6_a",
+    "path": "assets/answer-icons/q6_a.svg",
+    "concept": "Pinky promise",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q6_b",
+    "path": "assets/answer-icons/q6_b.svg",
+    "concept": "Listening ear and heart",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q6_c",
+    "path": "assets/answer-icons/q6_c.svg",
+    "concept": "Flirtatious wink",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q6_d",
+    "path": "assets/answer-icons/q6_d.svg",
+    "concept": "Shared dreams in conversation",
+    "posterTreatment": "revised motif",
+    "reason": "Replace a travel map with shared dreams in conversation.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q7_a",
+    "path": "assets/answer-icons/q7_a.svg",
+    "concept": "Butterflies",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q7_b",
+    "path": "assets/answer-icons/q7_b.svg",
+    "concept": "Heart lifting like a balloon",
+    "posterTreatment": "revised motif",
+    "reason": "Replace self-authenticity with emotional lightness.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q7_c",
+    "path": "assets/answer-icons/q7_c.svg",
+    "concept": "Sunrise",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  },
+  {
+    "answerId": "q7_d",
+    "path": "assets/answer-icons/q7_d.svg",
+    "concept": "Heart and unspoken dots",
+    "posterTreatment": "retained motif, redrawn consistently for web",
+    "reason": "Meaning remains appropriate; matched 96px geometry, 3px strokes and limited amber/ivory palette.",
+    "viewBox": "0 0 96 96",
+    "strokeWidth": 3
+  }
+]

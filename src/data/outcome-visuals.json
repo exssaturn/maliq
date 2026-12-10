@@ -1,0 +1,154 @@
+[
+  {
+    "archetype": "P",
+    "slug": "passionate",
+    "family": "Spark",
+    "motif": "One heart with two radiating arcs",
+    "bandPhoto": "assets/mad-2026-2.webp",
+    "shareOutput": "assets/share/passionate-1080x1920.png",
+    "shareStatus": "to-produce",
+    "shareDimensions": [
+      1080,
+      1920
+    ],
+    "socialAudio": false,
+    "alt": "The Passionate Romantic. Your heart beats to Aduh. Satu Malam Romantis @ Kuala Lumpur. Take the quiz.",
+    "shareOutputs": {
+      "en": "assets/share/passionate-en-1080x1920.png",
+      "bm": "assets/share/passionate-bm-1080x1920.png"
+    }
+  },
+  {
+    "archetype": "F",
+    "slug": "playful",
+    "family": "Spark",
+    "motif": "One heart tilted 12 degrees with three dancing dots",
+    "bandPhoto": "assets/mad-2026-3.webp",
+    "shareOutput": "assets/share/playful-1080x1920.png",
+    "shareStatus": "to-produce",
+    "shareDimensions": [
+      1080,
+      1920
+    ],
+    "socialAudio": false,
+    "alt": "The Playful Romantic. Your heart beats to Menari. Satu Malam Romantis @ Kuala Lumpur. Take the quiz.",
+    "shareOutputs": {
+      "en": "assets/share/playful-en-1080x1920.png",
+      "bm": "assets/share/playful-bm-1080x1920.png"
+    }
+  },
+  {
+    "archetype": "D",
+    "slug": "devoted",
+    "family": "Foundation",
+    "motif": "Two overlapping heart outlines with a shared baseline",
+    "bandPhoto": "assets/mad-2026-1.webp",
+    "shareOutput": "assets/share/devoted-1080x1920.png",
+    "shareStatus": "to-produce",
+    "shareDimensions": [
+      1080,
+      1920
+    ],
+    "socialAudio": false,
+    "alt": "The Devoted Romantic. Your heart beats to Pilihanku. Satu Malam Romantis @ Kuala Lumpur. Take the quiz.",
+    "shareOutputs": {
+      "en": "assets/share/devoted-en-1080x1920.png",
+      "bm": "assets/share/devoted-bm-1080x1920.png"
+    }
+  },
+  {
+    "archetype": "C",
+    "slug": "comforting",
+    "family": "Foundation",
+    "motif": "One heart enclosed in an open sheltering arch",
+    "bandPhoto": "assets/mad-2026-5.webp",
+    "shareOutput": "assets/share/comforting-1080x1920.png",
+    "shareStatus": "to-produce",
+    "shareDimensions": [
+      1080,
+      1920
+    ],
+    "socialAudio": false,
+    "alt": "The Comforting Romantic. Your heart beats to Senja Teduh Pelita. Satu Malam Romantis @ Kuala Lumpur. Take the quiz.",
+    "shareOutputs": {
+      "en": "assets/share/comforting-en-1080x1920.png",
+      "bm": "assets/share/comforting-bm-1080x1920.png"
+    }
+  },
+  {
+    "archetype": "Q",
+    "slug": "quiet",
+    "family": "Inner World",
+    "motif": "One small heart inside a larger fine-line heart",
+    "bandPhoto": "assets/mad-2026-6.webp",
+    "shareOutput": "assets/share/quiet-1080x1920.png",
+    "shareStatus": "to-produce",
+    "shareDimensions": [
+      1080,
+      1920
+    ],
+    "socialAudio": false,
+    "alt": "The Quiet Romantic. Your heart beats to Untitled. Satu Malam Romantis @ Kuala Lumpur. Take the quiz.",
+    "shareOutputs": {
+      "en": "assets/share/quiet-en-1080x1920.png",
+      "bm": "assets/share/quiet-bm-1080x1920.png"
+    }
+  },
+  {
+    "archetype": "R",
+    "slug": "dreamer",
+    "family": "Inner World",
+    "motif": "One heart with three rising star dots",
+    "bandPhoto": "assets/mad-2026-4.webp",
+    "shareOutput": "assets/share/dreamer-1080x1920.png",
+    "shareStatus": "to-produce",
+    "shareDimensions": [
+      1080,
+      1920
+    ],
+    "socialAudio": false,
+    "alt": "The Dreamer. Your heart beats to Semoga. Satu Malam Romantis @ Kuala Lumpur. Take the quiz.",
+    "shareOutputs": {
+      "en": "assets/share/dreamer-en-1080x1920.png",
+      "bm": "assets/share/dreamer-bm-1080x1920.png"
+    }
+  },
+  {
+    "archetype": "T",
+    "slug": "thoughtful",
+    "family": "Little Things",
+    "motif": "One heart framed by four small corner marks",
+    "bandPhoto": "assets/mad-2026-7.webp",
+    "shareOutput": "assets/share/thoughtful-1080x1920.png",
+    "shareStatus": "to-produce",
+    "shareDimensions": [
+      1080,
+      1920
+    ],
+    "socialAudio": false,
+    "alt": "The Thoughtful Romantic. Your heart beats to Kita Bikin Romantis. Satu Malam Romantis @ Kuala Lumpur. Take the quiz.",
+    "shareOutputs": {
+      "en": "assets/share/thoughtful-en-1080x1920.png",
+      "bm": "assets/share/thoughtful-bm-1080x1920.png"
+    }
+  },
+  {
+    "archetype": "S",
+    "slug": "sentimental",
+    "family": "Little Things",
+    "motif": "One heart framed like a keepsake photo",
+    "bandPhoto": "assets/mad-2026-8.webp",
+    "shareOutput": "assets/share/sentimental-1080x1920.png",
+    "shareStatus": "to-produce",
+    "shareDimensions": [
+      1080,
+      1920
+    ],
+    "socialAudio": false,
+    "alt": "The Sentimental Romantic. Your heart beats to Begini Begitu. Satu Malam Romantis @ Kuala Lumpur. Take the quiz.",
+    "shareOutputs": {
+      "en": "assets/share/sentimental-en-1080x1920.png",
+      "bm": "assets/share/sentimental-bm-1080x1920.png"
+    }
+  }
+]

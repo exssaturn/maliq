@@ -1,0 +1,403 @@
+{
+  "version": "4.0-candidate",
+  "codes": [
+    "P",
+    "F",
+    "D",
+    "C",
+    "Q",
+    "R",
+    "T",
+    "S"
+  ],
+  "archetypes": [
+    {
+      "code": "P",
+      "name": "The Passionate Romantic",
+      "song": "Aduh",
+      "emotion": "Desire",
+      "quote": "You don't just fall in love. You feel it in every heartbeat.",
+      "description": "You're all about chemistry, butterflies and those moments when the rest of the world seems to disappear. You love making someone feel desired, and you believe that even after years together, there should still be a little magic in every kiss.",
+      "superpower": "Making someone feel irresistible.",
+      "confession": "One meaningful glance and you're already replaying the moment in your head.",
+      "songConnection": "Its playful, lovestruck energy captures the excitement and wonderful unpredictability of falling for someone.",
+      "invitation": "Give your heart a night it won't forget.",
+      "share": "Still a sucker for butterflies. My heart beats to Aduh.",
+      "secondary": "There's also a little spark in you. Even the simplest moments can give you butterflies when you're with someone special.",
+      "audioSeconds": 24,
+      "audioDirection": "Recognisable vocal hook"
+    },
+    {
+      "code": "F",
+      "name": "The Playful Romantic",
+      "song": "Menari",
+      "emotion": "Joy",
+      "quote": "Your favourite kind of love comes with a little laughter.",
+      "description": "For you, romance is inside jokes, unexpected adventures and dancing badly together. You don't need everything to be perfect. In fact, the imperfect moments often become your favourites. You believe falling in love should also mean finding your favourite person to have fun with.",
+      "superpower": "Making love feel like fun.",
+      "confession": "Your preferred method of flirting is being just a little bit annoying.",
+      "songConnection": "Its joyful rhythm reflects your belief that love is something to enjoy, celebrate and dance your way through.",
+      "invitation": "Sing a little louder. Dance a little closer. Make the night yours.",
+      "share": "I flirt, I laugh, I dance. My heart beats to Menari.",
+      "secondary": "You also have a playful streak. No matter how serious life gets, you believe love should always leave room for laughter.",
+      "audioSeconds": 24,
+      "audioDirection": "Rhythmic groove into vocals"
+    },
+    {
+      "code": "D",
+      "name": "The Devoted Romantic",
+      "song": "Pilihanku",
+      "emotion": "Loyalty",
+      "quote": "Of all the possibilities in the world, you believe in choosing someone.",
+      "description": "You're a romantic who believes actions speak louder than promises. Being there, making time and choosing someone through life's changing seasons mean more to you than any extravagant gesture. When someone matters to you, you make sure they know it.",
+      "superpower": "Making someone feel chosen.",
+      "confession": "When you say ‘I'll be there,’ you've probably already rearranged your entire schedule.",
+      "songConnection": "Its expression of sincere, lasting affection reflects your belief that love is not just a feeling, but a choice.",
+      "invitation": "Make another beautiful memory with the people you choose.",
+      "share": "When I choose you, I choose you. My heart beats to Pilihanku.",
+      "secondary": "You also have a devoted side. When someone matters to you, you believe in showing up and making time for them.",
+      "audioSeconds": 28,
+      "audioDirection": "Emotionally expressive chorus"
+    },
+    {
+      "code": "C",
+      "name": "The Comforting Romantic",
+      "song": "Senja Teduh Pelita",
+      "emotion": "Peace",
+      "quote": "For you, love should feel like coming home.",
+      "description": "You're drawn to the kind of connection where nobody needs to pretend. You appreciate honest conversations, comfortable silences and the feeling of being understood. Your way of loving is creating a little corner of the world where someone can simply be themselves.",
+      "superpower": "Making someone feel safe.",
+      "confession": "A simple ‘How was your day?’ can easily turn into a two-hour heart-to-heart.",
+      "songConnection": "Its warmth and gentle atmosphere reflect the peace and emotional connection you treasure.",
+      "invitation": "A night of beautiful music with the people who feel like home.",
+      "share": "Love should feel like home. My heart beats to Senja Teduh Pelita.",
+      "secondary": "You also find romance in emotional closeness and the comfort of being completely yourself with someone.",
+      "audioSeconds": 28,
+      "audioDirection": "Gentle melodic passage with vocals"
+    },
+    {
+      "code": "Q",
+      "name": "The Quiet Romantic",
+      "song": "Untitled",
+      "emotion": "Depth",
+      "quote": "Some of your most beautiful feelings never quite make it into words.",
+      "description": "You might not always say exactly how you feel, but your emotions run deep. You find meaning in subtle gestures, meaningful glances and songs that seem to understand you better than anyone else. There's a whole romantic universe inside your head.",
+      "superpower": "Finding meaning in the unspoken.",
+      "confession": "You've probably typed a heartfelt message, deleted it, and sent a song instead.",
+      "songConnection": "Its vulnerability and unspoken longing resonate with the feelings you sometimes find difficult to express.",
+      "invitation": "Let MALIQ put your unspoken feelings into music.",
+      "share": "Big feelings. Few words. My heart beats to Untitled.",
+      "secondary": "Some of your romantic feelings run deeper than your words. You appreciate those moments when a simple gesture says everything.",
+      "audioSeconds": 30,
+      "audioDirection": "Intimate opening or emotional refrain"
+    },
+    {
+      "code": "R",
+      "name": "The Dreamer",
+      "song": "Semoga",
+      "emotion": "Hope",
+      "quote": "Your favourite love stories are the ones that haven't been written yet.",
+      "description": "You believe in possibilities, unexpected encounters and beautiful new beginnings. You love imagining future adventures and all the wonderful things that could happen. For you, romance is not only about what exists today, but also what tomorrow might bring.",
+      "superpower": "Making the future feel exciting.",
+      "confession": "You've mentally planned an entire holiday before the first date has even happened.",
+      "songConnection": "Its hopeful spirit reflects your belief in beautiful possibilities and the good things that love can bring.",
+      "invitation": "Sometimes the best stories begin with a single night.",
+      "share": "Already dreaming about our next chapter. My heart beats to Semoga.",
+      "secondary": "Part of you is always imagining the next beautiful chapter and all the possibilities that come with it.",
+      "audioSeconds": 26,
+      "audioDirection": "Uplifting vocal refrain"
+    },
+    {
+      "code": "T",
+      "name": "The Thoughtful Romantic",
+      "song": "Kita Bikin Romantis",
+      "emotion": "Care",
+      "quote": "You have a talent for making ordinary moments extraordinary.",
+      "description": "You notice the little things. A favourite snack, an unexpected message or remembering something mentioned months ago is your way of showing affection. You don't wait for special occasions to be romantic. You create them, often without the other person even realising it.",
+      "superpower": "Making someone feel noticed.",
+      "confession": "You probably remember their favourite food better than they do.",
+      "songConnection": "Its celebration of love in everyday moments reflects the way you quietly create romance wherever you go.",
+      "invitation": "Let's turn an ordinary night into something extraordinary.",
+      "share": "The little things are my big things. My heart beats to Kita Bikin Romantis.",
+      "secondary": "You also have an eye for the little things, finding small but meaningful ways to make someone feel special.",
+      "audioSeconds": 25,
+      "audioDirection": "Recognisable title hook"
+    },
+    {
+      "code": "S",
+      "name": "The Sentimental Romantic",
+      "song": "Begini Begitu",
+      "emotion": "Memories",
+      "quote": "Some moments end, but the feelings stay forever.",
+      "description": "You're a collector of memories. A song, a photograph or a familiar place can take you right back to a beautiful moment. You treasure the little traditions and shared experiences that become more meaningful with time. For you, romance is creating moments worth remembering.",
+      "superpower": "Making memories last.",
+      "confession": "Old concert tickets, handwritten notes and random souvenirs are basically priceless historical artefacts.",
+      "songConnection": "Its appreciation of togetherness and precious shared moments reflects the memories your heart loves to keep.",
+      "invitation": "Create a memory that comes back every time the music plays.",
+      "share": "Collecting memories, one song at a time. My heart beats to Begini Begitu.",
+      "secondary": "There's a nostalgic side to your heart, too. Meaningful songs and shared memories tend to stay with you.",
+      "audioSeconds": 28,
+      "audioDirection": "Tender passage about togetherness"
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "theme": "Attraction",
+      "text": "What makes your heart skip a beat?",
+      "weight": 5,
+      "options": [
+        {
+          "id": "q1_a",
+          "text": "That irresistible chemistry.",
+          "primary": "P",
+          "secondary": "F"
+        },
+        {
+          "id": "q1_b",
+          "text": "Someone who makes me laugh effortlessly.",
+          "primary": "F",
+          "secondary": null
+        },
+        {
+          "id": "q1_c",
+          "text": "Feeling like I can completely let my guard down.",
+          "primary": "C",
+          "secondary": "Q"
+        },
+        {
+          "id": "q1_d",
+          "text": "Imagining what we could become together.",
+          "primary": "R",
+          "secondary": null
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "theme": "Affection",
+      "text": "How do you say ‘I love you’ without saying it?",
+      "weight": 6,
+      "options": [
+        {
+          "id": "q2_a",
+          "text": "Remember their favourite little things.",
+          "primary": "T",
+          "secondary": "D"
+        },
+        {
+          "id": "q2_b",
+          "text": "Send them a song that says it all.",
+          "primary": "Q",
+          "secondary": null
+        },
+        {
+          "id": "q2_c",
+          "text": "Show up for them, even when it's inconvenient.",
+          "primary": "D",
+          "secondary": "C"
+        },
+        {
+          "id": "q2_d",
+          "text": "Turn a favourite shared memory into a little gift.",
+          "primary": "S",
+          "secondary": "T"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "theme": "Satu Malam Romantis",
+      "text": "MALIQ is performing in Kuala Lumpur. What would make your night perfect?",
+      "weight": 4,
+      "options": [
+        {
+          "id": "q3_a",
+          "text": "Singing and dancing like nobody's watching.",
+          "primary": "F",
+          "secondary": null
+        },
+        {
+          "id": "q3_b",
+          "text": "That electric moment when our eyes meet.",
+          "primary": "P",
+          "secondary": "Q"
+        },
+        {
+          "id": "q3_c",
+          "text": "A memory that comes back whenever I hear that song.",
+          "primary": "S",
+          "secondary": null
+        },
+        {
+          "id": "q3_d",
+          "text": "A quiet moment together in the middle of the crowd.",
+          "primary": "C",
+          "secondary": "Q"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "theme": "Can Machines Fall In Love?",
+      "text": "A machine has planned your perfect date. What would make it feel truly human?",
+      "weight": 5,
+      "options": [
+        {
+          "id": "q4_a",
+          "text": "A personal touch that only they would think of.",
+          "primary": "T",
+          "secondary": null
+        },
+        {
+          "id": "q4_b",
+          "text": "A look that says more than words.",
+          "primary": "Q",
+          "secondary": null
+        },
+        {
+          "id": "q4_c",
+          "text": "Knowing they made the effort to be there.",
+          "primary": "D",
+          "secondary": null
+        },
+        {
+          "id": "q4_d",
+          "text": "Something going hilariously off-script.",
+          "primary": "F",
+          "secondary": null
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "theme": "Kita Bikin Romantis",
+      "text": "How would you turn an ordinary Sunday into something romantic?",
+      "weight": 6,
+      "options": [
+        {
+          "id": "q5_a",
+          "text": "Go on an adventure with absolutely no plan.",
+          "primary": "F",
+          "secondary": null
+        },
+        {
+          "id": "q5_b",
+          "text": "Surprise them with their favourite breakfast.",
+          "primary": "T",
+          "secondary": null
+        },
+        {
+          "id": "q5_c",
+          "text": "Revisit a place that means something to us.",
+          "primary": "S",
+          "secondary": null
+        },
+        {
+          "id": "q5_d",
+          "text": "Make a bucket list of things we'd love to do together.",
+          "primary": "R",
+          "secondary": "F"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "theme": "Keeping love alive",
+      "text": "When life gets busy, how do you keep the romance alive?",
+      "weight": 6,
+      "options": [
+        {
+          "id": "q6_a",
+          "text": "Keep our promises, even on the busiest days.",
+          "primary": "D",
+          "secondary": null
+        },
+        {
+          "id": "q6_b",
+          "text": "Make time to listen and really understand each other.",
+          "primary": "C",
+          "secondary": null
+        },
+        {
+          "id": "q6_c",
+          "text": "Keep flirting like it's our first date.",
+          "primary": "P",
+          "secondary": "F"
+        },
+        {
+          "id": "q6_d",
+          "text": "Plan little adventures we can look forward to.",
+          "primary": "R",
+          "secondary": "D"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "theme": "The heart",
+      "text": "Which words would melt your heart?",
+      "weight": 5,
+      "options": [
+        {
+          "id": "q7_a",
+          "text": "‘You still give me butterflies.’",
+          "primary": "P",
+          "secondary": null
+        },
+        {
+          "id": "q7_b",
+          "text": "‘I never feel like I have to pretend around you.’",
+          "primary": "C",
+          "secondary": "Q"
+        },
+        {
+          "id": "q7_c",
+          "text": "‘I can't wait to see what our future holds.’",
+          "primary": "R",
+          "secondary": "D"
+        },
+        {
+          "id": "q7_d",
+          "text": "‘You understand the things I can't put into words.’",
+          "primary": "Q",
+          "secondary": "C"
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "secondaryWeight": 1,
+    "behaviorQuestions": [
+      "q2",
+      "q5",
+      "q6"
+    ],
+    "ranking": [
+      "totalWeightedScore",
+      "primaryCount",
+      "behaviorPrimaryCount",
+      "secondaryCount",
+      "questionPriorityVector",
+      "codeOrderFallback"
+    ],
+    "questionPriority": [
+      "q2",
+      "q6",
+      "q7",
+      "q5",
+      "q4",
+      "q1",
+      "q3"
+    ],
+    "secondaryResult": {
+      "maximumMargin": 1,
+      "minimumPrimaryCount": 2,
+      "minimumBehaviorPrimaryCount": 1
+    }
+  },
+  "packageVersion": "1.0.0",
+  "status": "implementation-baseline-pending-release-approval",
+  "sourceVersion": "4.0-candidate",
+  "schemaVersion": "1.0.0"
+}
