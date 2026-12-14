@@ -373,7 +373,7 @@
   },
   {
     "path": "dist/data/campaign.json",
-    "bytes": 3988
+    "bytes": 3995
   },
   {
     "path": "dist/data/locales/bm.json",
@@ -401,7 +401,7 @@
   },
   {
     "path": "dist/index.html",
-    "bytes": 2698
+    "bytes": 2705
   },
   {
     "path": "dist/loading.mjs",
@@ -425,7 +425,7 @@
   },
   {
     "path": "dist/runtime-config.mjs",
-    "bytes": 2958
+    "bytes": 2965
   },
   {
     "path": "dist/scoring.mjs",
